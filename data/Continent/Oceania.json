@@ -1,0 +1,33 @@
+{
+    
+    "New Zealand": {
+        "name": "New Zealand",
+        "code": "NZ",
+        "continent": "Oceania"
+    },
+    "Fiji": {
+        "name": "Fiji",
+        "code": "FJ",
+        "continent": "Oceania"
+    },
+    "Papua New Guinea": {
+        "name": "Papua New Guinea",
+        "code": "PG",
+        "continent": "Oceania"
+    },
+    "Samoa": {
+        "name": "Samoa",
+        "code": "WS",
+        "continent": "Oceania"
+    },
+    "Tonga": {
+        "name": "Tonga",
+        "code": "TO",
+        "continent": "Oceania"
+    },
+    "Vanuatu": {
+        "name": "Vanuatu",
+        "code": "VU",
+        "continent": "Oceania"
+    }
+}

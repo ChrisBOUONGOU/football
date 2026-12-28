@@ -1,3 +1,4 @@
+
 const map = new jsVectorMap({
             selector: '#world-map',
             map: 'world',
@@ -18,6 +19,6 @@ const map = new jsVectorMap({
             },
 
             onRegionClick(event, code) {
-                alert('Pays sélectionné : ' + code);
+                alert('Pays sélectionné : ' + event.target.dataset.name + ' (Code : ' + code + ')'  );
             }
         });

@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Eden Park",
+        "location": "Auckland",
+        "capacity": 50000,
+        "latitude": -36.8485,
+        "longitude": 174.7633,
+        "category": 1
+        
+    },
+    {
+        "name": "Forsyth Barr Stadium",
+        "location": "Dunedin",
+        "capacity": 30000,
+        "latitude": -45.8742,
+        "longitude": 170.5036,
+        "category": 2
+    },
+    {
+        "name": "Westpac Stadium",
+        "location": "Wellington",
+        "capacity": 35000,
+        "latitude": -41.2865,
+        "longitude": 174.7762,
+        "category": 2
+    }
+
+
+]
+    
