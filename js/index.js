@@ -35,7 +35,7 @@ async function loadStadiums() {
 
                 // Le continent indiqué dans le pays détermine le dossier des données.
                 const countryContinent = country.continent || continentFile;
-                const countryFile = country.name.replace(/\\s+/g, '');
+                const countryFile = country.name.replace(/\s+/g, '');
 
                 try {
                     const countryResponse = await fetch(
@@ -157,9 +157,9 @@ async function initializeMap() {
 
             alert(
                 stadium.name +
-                '\\nVille : ' + stadium.location +
-                '\\nCapacité : ' + stadium.capacity.toLocaleString('fr-FR') +
-                '\\nCatégorie : ' + stadium.category
+                '\nVille : ' + stadium.location +
+                '\nCapacité : ' + stadium.capacity.toLocaleString('fr-FR') +
+                '\nCatégorie : ' + stadium.category
             );
         }
     });
